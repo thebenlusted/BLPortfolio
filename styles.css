@@ -1,0 +1,106 @@
+/* Basic CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 400;
+    background: #eeeef0;
+    color: #222;
+    line-height: 1.6;
+    padding:80px 260px;
+    overflow:hidden;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px 80px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    color: #2d3a4b;
+    margin-bottom: 16px;
+}
+
+/* Links */
+a {
+    color: #1892f5;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+a:hover {
+    color: #193142;
+    text-decoration: underline;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    padding: 10px 24px;
+    background: #0078d7;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 500;
+    transition: border 0.2s;
+}
+.button:hover {
+    background: #005fa3;
+}
+
+
+.columns {
+    display: flex;
+    gap: 2rem;
+}
+
+.column.left {
+    flex: 1;
+}
+
+.column.right {
+    flex: 2;
+    text-align: right;
+}
+
+footer {
+    text-align: left;
+    position: absolute;
+    bottom: 40px;
+    width: 100%;
+}
+
+table {
+    border-spacing: 16px;
+    margin-right: 0;
+    margin-left: auto;
+}
+
+td {
+    padding:16px;
+    background-color: transparent;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+td:hover h3 {
+    text-decoration: underline;
+    transform: translateY(-8px);
+}
+
+.project-table ul a {
+    color: #0b6dc9;
+}
+.project-table ul a:hover {
+    color: #193142;
+    text-decoration: underline;
+}
